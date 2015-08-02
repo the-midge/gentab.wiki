@@ -1,7 +1,7 @@
 # Documentation des fichiers .m
 ## Fonctions
 L'entête doit être commenté de la façon suivante:
-`    % nom_de_la_fonction.m  
+`    % nom_de_la_fonction.m   
     %   
     %     USAGE:   
     %       [argout1, argout2]=nom_de_la_fonction(argin1, argin2)   
