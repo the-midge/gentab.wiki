@@ -1,9 +1,11 @@
 # Documentation des fichiers .m
 ## Fonctions
-L'entête doit être commenté de la façon suivante:
-`    % nom_de_la_fonction.m    
-    %     BUT:   
-    %       Cette fonction sert à ceci dans le cadre de telle fonctionnalité.  
+L'entête doit être commenté de la façon suivante:    
+
+
+`    % nom_de_la_fonction.m   
+    %     BUT:    
+    %       Cette fonction sert à ceci dans le cadre de telle fonctionnalité.    
     `    
 
 ***
