@@ -3,9 +3,8 @@
 L'entête doit être commenté de la façon suivante:    
 
 
-`% nom_de_la_fonction.m`    
-`%`    
-
+    % nom_de_la_fonction.m
+    %
     %     USAGE:   
     %       [argout1, argout2]=nom_de_la_fonction(argin1, argin2)   
     %<tab>ATTRIBUTS:    
@@ -18,9 +17,9 @@ L'entête doit être commenté de la façon suivante:
     %     DESCRIPTION:   
     %       Cette fonction est basée sur tel principe. Elle utilise permet de renvoyer quelquechose à partir  d'autre   
     %       chose.  
-    %     BUT:    \n
-    %       Cette fonction sert à ceci dans le cadre de telle fonctionnalité.    \n
-    `    \n
+    %     BUT:    
+    %       Cette fonction sert à ceci dans le cadre de telle fonctionnalité.    
+    `
 
 ***
 
